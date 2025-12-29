@@ -1,0 +1,5 @@
+{
+  "name": "Agency Sanitizer v2",
+  "description": "An internal agency tool for neutralizing AI-generated code patterns, removing fingerprints from , Bolt, and Gemini outputs, and humanizing project structure and copy.",
+  "requestFramePermissions": []
+}
